@@ -3,4 +3,5 @@
 ```bash
 sudo systemctl disable sddm-plymouth
 sudo systemctl enable lightdm-plymouth
+sudo systemctl enable lightdm -f
 ```
