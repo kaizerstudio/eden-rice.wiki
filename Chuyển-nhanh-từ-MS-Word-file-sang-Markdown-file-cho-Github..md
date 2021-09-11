@@ -1,0 +1,2 @@
+- Yêu cầu: Package ``pandoc``. Cách cài đặt: ``sudo pacman -S pandoc``
+- Cách chuyển: ``pandoc --extract-media=. -s input.docx -t gfm -o output.md``
