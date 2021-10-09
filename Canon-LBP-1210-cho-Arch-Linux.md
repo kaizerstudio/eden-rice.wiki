@@ -5,6 +5,10 @@ Windows 10 không làm được, Arch thì có.
 systemctl enable cups.service
 systemctl start cups.service
 ```
+- Thêm user vào group ``lp``:
+```bash
+sudo lpadmin -p LBP1210 -m CNCUPSLBP1210CAPTK.ppd -v ccp://localhost:59687 -E
+```
 - Cài đặt ``capt-src`` qua ``yay`` để có driver.
 - Nhét máy in vào hệ thống:
 ```bash
